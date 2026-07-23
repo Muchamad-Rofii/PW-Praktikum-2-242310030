@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan 3 - Lab Pemrograman Web</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #ffffff;
+    }
+    .wrapper {
+      max-width: 850px;
+      margin: auto;
+      border: 2px solid #000000;
+      box-sizing: border-box;
+    }
+    header {
+      padding: 15px 20px;
+    }
+    header h1 {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 0;
+    }
+    nav {
+      background-color: #0078d7;
+      display: flex;
+      align-items: center;
+      padding: 0 15px;
+    }
+    nav img {
+      width: 30px;
+      height: 30px;
+      margin-right: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 18px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    nav a.aktif, nav a:hover {
+      background-color: #005a9e;
+    }
+    section {
+      background-color: #e6ecf2;
+      text-align: center;
+      padding: 50px 20px;
+      margin: 15px;
+    }
+    section h2 {
+      font-style: italic;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 32px;
+      margin: 0 0 20px 0;
+      color: #000000;
+    }
+    section p {
+      font-size: 13px;
+      color: #333333;
+      margin: 0;
+    }
+    article {
+      display: flex;
+      gap: 20px;
+      padding: 15px;
+    }
+    .card {
+      flex: 1;
+      border: 1px solid #0078d7;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card .konten {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+    .card p {
+      font-size: 13px;
+      line-height: 1.4;
+      color: #333333;
+      margin-top: 0;
+    }
+    .card .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 15px;
+    }
+    .btn-view {
+      background-color: transparent;
+      border: 1px solid #0078d7;
+      color: #0078d7;
+      padding: 6px 25px;
+      cursor: pointer;
+      font-size: 13px;
+      text-decoration: none;
+    }
+    .btn-view:hover {
+      background-color: #0078d7;
+      color: white;
+    }
+    .btn-view-filled {
+      background-color: #0078d7;
+      border: 1px solid #0078d7;
+      color: white;
+      padding: 6px 25px;
+      cursor: pointer;
+      font-size: 13px;
+      text-decoration: none;
+    }
+    .btn-view-filled:hover {
+      background-color: #005a9e;
+    }
+    .bottom p {
+      margin: 0;
+      font-size: 12px;
+      color: #666;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #333333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    
+    <!-- Element Semantik Header & Nav -->
+    <header>
+      <h1>Lab Pemrograman Web</h1>
+    </header>
+
+    <nav>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="white" style="margin-right:10px;"><circle cx="12" cy="12" r="10"/></svg>
+      <a href="#" class="aktif">Home</a>
+      <a href="Latihan-4.html">Profile</a>
+      <a href="#">Contact US</a>
+    </nav>
+
+    <!-- Element Semantik Section (Hero Quote) -->
+    <section>
+      <h2>“The purpose<br>of our lives<br>is to be happy.”</h2>
+      <p>- DALAI LAMA -</p>
+    </section>
+
+    <!-- Element Semantik Article -->
+    <article>
+      
+      <!-- Article 1 (Atom) -->
+      <div class="card">
+        <img src="images/atom-illustration.svg" alt="Atom Illustration">
+        <div class="konten">
+          <p>
+            An atom is the smallest unit of ordinary matter that forms a chemical element. Every solid, liquid, gas, and plasma is composed of neutral or ionized atoms.
+          </p>
+          <div class="bottom">
+            <a href="Latihan-1.html"><button class="btn-view">View</button></a>
+            <p>9 mins</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Article 2 (WWF) -->
+      <div class="card">
+        <img src="images/wwf-illustration.svg" alt="WWF Illustration">
+        <div class="konten">
+          <p>
+            World Wildlife Fund is committed to endangered species protection. See how we are ensuring that the world our children inherit will be home to the same.
+          </p>
+          <div class="bottom">
+            <a href="Latihan-2.html"><button class="btn-view-filled">View</button></a>
+            <p>9 mins</p>
+          </div>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- Element Semantik Footer -->
+    <footer>
+      Copyright © Muchamad Rofii 2026
+    </footer>
+
+  </div>
+
+</body>
+</html>
